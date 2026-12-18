@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102d25" />
+  <meta name="description" content="AayurHerb — a thoughtful guide to traditional plant knowledge, everyday wellbeing and safer health decisions." />
+  <title>AayurHerb — Nature, Knowledge & Wellbeing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="AayurHerb home"><span class="brand-mark">✳</span><span>Aayur<span>Herb</span><small>ROOTED IN NATURE</small></span></a>
+    <nav class="nav-links"><a href="#how">How it works</a><a href="#library">Plant library</a><a href="#safety">Safety first</a></nav>
+    <div class="nav-actions"><button class="language" id="languageBtn" aria-label="Switch language">తెలుగు</button><a class="nav-cta" href="#assistant">Explore assistant <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> A MORE THOUGHTFUL WAY TO WELLBEING</div>
+        <h1>Ancient wisdom.<br><em>Clearer choices.</em></h1>
+        <p class="hero-lead">Explore traditional plant knowledge and everyday wellbeing guidance — with modern health-safety checks built in.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#assistant">Ask AayurHerb <span>↗</span></a><a class="text-link" href="#how">Discover how it works <span>↓</span></a></div>
+        <div class="trust-line"><div class="avatar-stack"><i>✿</i><i>+</i><i>♥</i></div><span>Nature-inspired knowledge, with safety at the centre.</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-image"></div><div class="floating-note note-top"><span class="note-icon">✳</span><span><b>Plant wisdom</b><small>Learn, don't self-prescribe</small></span></div>
+        <div class="floating-note note-bottom"><span class="shield">✓</span><span><b>Safety-aware guidance</b><small>Know when to seek care</small></span></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap reveal"><div><strong>01</strong><span>Understand your concern</span></div><div><strong>02</strong><span>Explore trusted knowledge</span></div><div><strong>03</strong><span>Choose safer next steps</span></div><div class="stats-note">Not a substitute for a clinician or emergency service.</div></section>
+
+    <section class="assistant-section section-wrap" id="assistant">
+      <div class="section-heading reveal"><div><div class="eyebrow">YOUR WELLBEING COMPANION</div><h2>What’s on your mind <em>today?</em></h2></div><p>Tell us what you're experiencing. We'll help you understand general next steps and when professional care matters.</p></div>
+      <div class="assistant-shell reveal">
+        <aside class="assistant-aside"><div class="assistant-avatar">✳</div><div class="assistant-name">AayurHerb Guide <span class="online-dot"></span></div><p>A calm place to start. I share general education, not medical diagnoses or prescriptions.</p><div class="aside-divider"></div><div class="aside-label">I CAN HELP YOU</div><div class="capability">⌕ <span>Understand common symptoms</span></div><div class="capability">♧ <span>Explore traditional plants</span></div><div class="capability">♡ <span>Find safer next steps</span></div><div class="aside-foot"><span>◈</span> Your wellbeing comes first</div></aside>
+        <div class="chat-area"><div class="chat-top"><div><b>Health conversation</b><small>General guidance · Safety-aware</small></div><span class="secure-label">✦ PRIVATE DEMO</span></div>
+          <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="message-row bot-row"><div class="mini-avatar">✳</div><div class="bubble bot-bubble"><span class="bubble-time">AAYURHERB GUIDE</span><p>Hello! 🌿 What would you like to understand today? You can describe a symptom or ask about a plant. I'll share general information and help you decide whether medical care is needed.</p></div></div></div>
+          <div class="suggestions" id="suggestions"><button class="suggestion" data-prompt="I have a mild cold and runny nose">Mild cold symptoms</button><button class="suggestion" data-prompt="Tell me about tulsi and its safety">Learn about tulsi</button><button class="suggestion" data-prompt="I have a headache">Headache</button></div>
+          <form class="chat-input" id="chatForm"><label class="sr-only" for="userMessage">Describe your concern</label><textarea id="userMessage" rows="1" placeholder="Describe what you're experiencing…" required></textarea><button type="submit" aria-label="Send message">↑</button></form><div class="chat-disclaimer">AayurHerb is an educational demo — not a doctor, diagnosis, prescription or emergency service.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how"><div class="section-wrap"><div class="section-heading reveal"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Guidance that starts<br><em>with understanding.</em></h2></div><p>Traditional knowledge deserves thoughtful context. Here's how AayurHerb helps you navigate information more safely.</p></div><div class="steps-grid"><article class="step-card reveal"><span class="step-number">01 / LISTEN</span><div class="step-icon">⌕</div><h3>Share your concern</h3><p>Describe symptoms, how long they have lasted and what you want to learn.</p></article><article class="step-card reveal"><span class="step-number">02 / INFORM</span><div class="step-icon">♧</div><h3>Explore knowledge</h3><p>Read general health education and traditional plant information, including known cautions.</p></article><article class="step-card reveal"><span class="step-number">03 / GUIDE</span><div class="step-icon">♡</div><h3>Choose a safe next step</h3><p>See when self-care may be reasonable and when a qualified clinician should assess you.</p></article></div></div></section>
+
+    <section class="plant-section section-wrap" id="library"><div class="section-heading reveal"><div><div class="eyebrow">THE PLANT LIBRARY</div><h2>Get to know the <em>ingredients.</em></h2></div><p>Learn what traditional use means — and why natural does not automatically mean safe.</p></div><div class="plant-grid"><article class="plant-card reveal"><div class="plant-photo plant-tulsi"></div><div class="plant-info"><span class="plant-tag">HERB · EDUCATION</span><h3>Tulsi</h3><p>Holy basil has a long history in traditional Indian practices. Clinical evidence for treating specific illnesses is limited.</p><button class="learn-link" data-plant="tulsi">Explore plant <span>↗</span></button></div></article><article class="plant-card reveal"><div class="plant-photo plant-ginger"></div><div class="plant-info"><span class="plant-tag">ROOT · EDUCATION</span><h3>Ginger</h3><p>Used in food and traditional practices. It may interact with some medicines and can cause heartburn.</p><button class="learn-link" data-plant="ginger">Explore plant <span>↗</span></button></div></article><article class="plant-card reveal"><div class="plant-photo plant-turmeric"></div><div class="plant-info"><span class="plant-tag">SPICE · EDUCATION</span><h3>Turmeric</h3><p>A familiar culinary spice. Concentrated supplements are different from food use and may carry risks.</p><button class="learn-link" data-plant="turmeric">Explore plant <span>↗</span></button></div></article></div></section>
+
+    <section class="safety-section" id="safety"><div class="section-wrap safety-inner"><div class="safety-symbol">✚</div><div class="safety-copy"><div class="eyebrow">NON-NEGOTIABLE: YOUR SAFETY</div><h2>Some symptoms need<br><em>medical attention.</em></h2><p>Do not wait for herbal or home remedies if symptoms may be serious. Seek urgent medical help for difficulty breathing, chest pain, fainting, severe bleeding, sudden weakness, confusion, seizures or a severe allergic reaction.</p><p>For persistent, worsening or recurring symptoms, consult a qualified doctor. Children, pregnancy, older adults and people taking regular medicines need extra care before using herbs or supplements.</p><a href="https://112.gov.in/" target="_blank" rel="noopener" class="button button-light">India emergency help · 112 ↗</a></div><div class="safety-side"><div class="safety-card"><span>01</span><b>No diagnosis</b><small>Symptoms alone cannot confirm a disease.</small></div><div class="safety-card"><span>02</span><b>No DIY prescriptions</b><small>Herbs can interact with medicines or cause harm.</small></div><div class="safety-card"><span>03</span><b>Professional care matters</b><small>Get assessed when symptoms are severe or don't improve.</small></div></div></div></section>
+
+    <section class="closing section-wrap"><div class="closing-leaf">✳</div><div class="eyebrow">A BETTER RELATIONSHIP WITH WELLBEING</div><h2>Rooted in tradition.<br><em>Guided by care.</em></h2><a class="button button-primary" href="#assistant">Start a conversation <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">✳</span><span>Aayur<span>Herb</span><small>ROOTED IN NATURE</small></span></a><p>Educational wellness information only. Not medical advice.</p><span>© <span id="year"></span> AayurHerb</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
